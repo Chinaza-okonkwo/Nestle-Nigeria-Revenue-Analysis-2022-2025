@@ -3,7 +3,7 @@
 An end-to-end financial and macroeconomic analysis evaluating **Nestlé Nigeria PLC's** top-line revenue growth from 2022 to 2025 across three lenses: **Nominal Naira (₦)**, **Real Inflation-Adjusted Naira (2022 = 100)**, and **USD-Equivalent Revenue ($)**.
 
 ## Dashboard Preview
-![Nestlé Nigeria Revenue Dashboard](dashboard.png)
+![Nestlé Nigeria Revenue Dashboard](dashboard.png.png)
 
 ## Key Findings (2022–2025)
 * **Nominal CAGR (+39.3%):** Reported revenue nearly tripled from **₦446.8B** (2022) to **₦1.21T** (2025), driven heavily by inflation-led price adjustments.
